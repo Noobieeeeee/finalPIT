@@ -21,6 +21,4 @@ node_modules/
 .DS_Store
 .vscode/
 .idea/
-*.db
 *.sqlite
-posts.db
